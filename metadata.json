@@ -1,0 +1,6 @@
+{
+  "name": "Зона Отчуждения: Периметр",
+  "description": "3D шутер от первого лица в духе S.T.A.L.K.E.R. с сюжетной катсценой, бункером Сидоровича, торговлей, аномалиями, мутантами, артефактами и КПК с тайниками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
